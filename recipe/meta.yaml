@@ -24,18 +24,16 @@ requirements:
   run:
     - obspec_utils >=0.9.0
     - obstore >=0.7.0
-    - universal-pathlib
-    - zarr >=3.1.6
+    - zarr >=3.5.0
     - python >={{ python_min }}
     - xarray >=2025.06.0
     - numpy >=2.1.0
     - packaging
-    - numcodecs >=0.15.1
+    - numcodecs >=0.18.0
     - ujson
   run_constrained:
     - imagecodecs >=2024.6.1
-    - kerchunk >=0.2.8
-    - icechunk >=1.1.2
+    - icechunk >=2.0.3
 
 test:
   imports:
